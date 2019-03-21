@@ -1,5 +1,3 @@
-## Eclipse Compatibility
-
 The following chart shows recent versions, and their compatibility with major Eclipse releases.
 
 formatter-maven-plugin | Eclipse Release | JDT Core
