@@ -2,6 +2,8 @@ The following chart shows recent versions, and their compatibility with major Ec
 
 formatter-maven-plugin | Eclipse<br/>Name | Eclipse<br/>Version | JDT Core
 -----------------------|------------------|---------------------|---------
+2.15                   | 2021-03          | 4.19                | 3.25
+2.14                   | 2020-12          | 4.18                | 3.24
 2.13                   | 2020-09          | 4.17                | 3.23
 2.12                   | 2020-06          | 4.16                | 3.22
 2.11                   | 2019-09          | 4.13                | 3.19
